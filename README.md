@@ -22,5 +22,5 @@ pip install pandas numpy matplotlib scikit-learn
  - Ensure the code reads: pd.read_csv("Customer.csv")
  - Run the script to generate 2D and 3D cluster visualizations.
 
-### . KEY FINDINGS:
+### 5. KEY FINDINGS:
  - Customers are automatically labeled and grouped into 'Clus_km' categories.
